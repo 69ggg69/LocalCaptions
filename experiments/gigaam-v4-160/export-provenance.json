@@ -1,0 +1,10 @@
+{
+  "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+  "sourceSha256": "dc0b2b56e98c55dddcce2ec6400ea8df3958883a700c153a869577bcf4f52db8",
+  "prefix": "rnnt_dynamic",
+  "contextMs": 160,
+  "seconds": 29.541653969034087,
+  "python": "3.14.10",
+  "torch": "2.11.0+cpu",
+  "androidValidated": false
+}

@@ -1,0 +1,64 @@
+{
+  "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+  "sourceSha256": "dc0b2b56e98c55dddcce2ec6400ea8df3958883a700c153a869577bcf4f52db8",
+  "androidValidated": false,
+  "change": "Removed whole-file encoder/advance manifest entries; streaming frontend, recurrent encoder and both RNNT heads unchanged.",
+  "files": {
+    "rnnt_dynamic_stream_frontend.onnx": {
+      "size": 3228803,
+      "sha256": "67903ea5bc505758cd96fca9e810170fa476d8e3d7de8c3bb61364998accf3bf"
+    },
+    "rnnt_dynamic_stream_step.onnx": {
+      "size": 948135266,
+      "sha256": "4667a003930a4efa640a510b418e21c0c6897b2987bbb656693c12fc21231980"
+    },
+    "rnnt_dynamic_e2e_decoder.onnx": {
+      "size": 4599971,
+      "sha256": "d37b53d9a9f79b5ef1f05c8e42819e910ff4aea95a954e21a8c07dc295bce0d3"
+    },
+    "rnnt_dynamic_e2e_joint.onnx": {
+      "size": 2712939,
+      "sha256": "e9b0f5c91177cc880df1123a7138934b8bae28c9941b044dcaa46d55ff8a6393"
+    },
+    "rnnt_dynamic_raw_decoder.onnx": {
+      "size": 4599971,
+      "sha256": "572c02ecb9c7b09363cab1c735f48f6c5dacfac3eadd74c884d1b1767b6729a8"
+    },
+    "rnnt_dynamic_raw_joint.onnx": {
+      "size": 2712939,
+      "sha256": "8c9130bb54fc0f4acd40eab3233c42966a4c983559a688b74bcbac451f7a513c"
+    },
+    "rnnt_dynamic.yaml": {
+      "size": 1780,
+      "sha256": "27bb3bc4a1603938b1e3c86eb93a35a930d8ae4c4da923a524f499f18c837ab6"
+    },
+    "rnnt_dynamic_raw_tokenizer.model": {
+      "size": 15374,
+      "sha256": "dcbe2598d1b374065091832970593a06065d498a43fbb1787de73e180d0556bc"
+    },
+    "rnnt_dynamic_e2e_tokenizer.model": {
+      "size": 14686,
+      "sha256": "f547bcb38e071694ef1ddb25d9d40c86b4ab88cd0b16ab9fd52f27dd52c48e39"
+    },
+    "mobile-tensor-contract.json": {
+      "size": 39493,
+      "sha256": "7286b690038ffd83c725ded7893662f5e40696a84e2652c2b1b4b6d88be2b0ec"
+    },
+    "export-provenance.json": {
+      "size": 305,
+      "sha256": "1b023e50120e92209a2bbe05e4304df126d751621d604e47b5e33c8fc4d698f0"
+    },
+    "desktop-benchmark.json": {
+      "size": 489,
+      "sha256": "5f709a12bcfc9ecaa3aa1364dd17ff1f9da7ca87928e5984462c4ce3f6d99585"
+    },
+    "rnnt_dynamic.streaming.json": {
+      "size": 6195,
+      "sha256": "6304f09a80b8d768d957e3379309e9c9df4aab39229e57aa59ede009cdaf94a5"
+    },
+    "upstream-manifest.original.json": {
+      "size": 6313,
+      "sha256": "2669e82bd8d18f909c6156cbb41f8f6199d1766f393ab513dc8cf5216c43f6a1"
+    }
+  }
+}

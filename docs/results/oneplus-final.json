@@ -1,0 +1,145 @@
+{
+  "device": "OnePlus 15 CPH2747",
+  "sdk": 37,
+  "apkSha256": "608a97558268703e55d2b3a1c1d55d04f7e95439ba31a930af16026742e68c86",
+  "passed": 25,
+  "optInBenchmarksSkipped": 2,
+  "failures": 0,
+  "results": [
+    {
+      "class": "org.localcaptions.MainActivityLifecycleTest",
+      "test": "backgroundPausesCaptureAndForegroundRequiresExplicitResume",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.AudioCaptureDeviceTest",
+      "test": "builtinInputRecordsContinuousMonoWithoutChangingOutputMode",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.EnrollmentRecorderTest",
+      "test": "consentingReferenceVoicePassesVadAndPersistsSeveralProtectedProfiles",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.PipelineEnduranceBenchmark",
+      "test": "productionPipelineAndUiAtRealtime",
+      "code": -4
+    },
+    {
+      "class": "org.localcaptions.audio.PipelineSmokeTest",
+      "test": "liteFullAndTextSwitchKeepAsrSessionAndReadCaptionsUntilExplicitStop",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.PipelineSmokeTest",
+      "test": "overloadingInputDoesNotBlockCaptureAndReportsDroppedAudio",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "settingsPersistAcrossRepositoryInstancesAndClampTextSize",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "encryptionRandomizesCiphertextAndRejectsTamperingAndWrongIdentity",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "enrollmentBatchRollsBackOnInvalidSampleAndSqlConstraintFailure",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "repositoryRoundTripsProfilesAndCascadesDeletionWithoutConsentBypass",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.EnduranceBenchmark",
+      "test": "combinedRealtimeInference",
+      "code": -4
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "nemotronGpuStreamsWithBoundedStateAndOverlapFlags",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "camPlusProducesFiniteUnitEmbeddingsAndSileroDetectsSpeech",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "tOneProducesStreamingPartialAndFinalRussianText",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "newSelfContactDefaultsToExcludedWithoutRecording",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "speakerPanelIsBoundedAndLiveTextKeepsUpdating",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "scrollingTheReaderDoesNotOpenControls",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "aVoiceProbeCannotSaveOrModifyTheProfile",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "largestTextAtDoubleSystemScaleRemainsScrollableAcrossThemes",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "excludedSpeechToggleCallsHost",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "pausedConversationOffersSeparateResumeAndFinishActions",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "readerControlsAreAvailableThroughTalkBackCustomAction",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "enrollmentRequiresExplicitConsent",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "fullModeCanBeSelectedDirectlyFromTheMainScreen",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "endingTheSessionRemainsAvailableWhileTheEngineIsBusy",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "readerHasOnlySpeakersAndTextUntilTheUserRequestsControls",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ui.CaptionsUiTest",
+      "test": "savingLowQualityEnrollmentIsDisabled",
+      "code": 0
+    }
+  ]
+}

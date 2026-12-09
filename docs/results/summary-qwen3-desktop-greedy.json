@@ -1,0 +1,142 @@
+{
+  "target": "desktopCPU",
+  "androidValidated": false,
+  "runtime": "llama.cpp b13081 llama-completion",
+  "model": "qwen3-1.7b",
+  "modelSha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+  "threads": 4,
+  "contextTokens": 4096,
+  "maximumOutputTokens": 512,
+  "promptTransport": "stdin",
+  "network": "offline",
+  "fixtures": [
+    {
+      "fixture": "plans_are_not_completed_actions",
+      "returnCode": 0,
+      "elapsedSeconds": 21.732,
+      "peakChildRssMiBMaxSoFar": 2404.18,
+      "stderrCharacters": 0,
+      "jsonParseError": false,
+      "anchorsPresent": [
+        "Казан",
+        "пятниц",
+        "6000",
+        "11:00",
+        "апрел"
+      ],
+      "anchorsMissing": [],
+      "forbiddenPatternMatches": [
+        "забронировал[аи]? гостиниц"
+      ],
+      "manualChecks": [
+        "Будущие действия не представлены как выполненные.",
+        "18 марта — исходный план; перенос на апрель не согласован.",
+        "Лимит 6000 рублей относится к одной ночи."
+      ],
+      "outputSyntheticOnly": {
+        "title": "Обсуждение поездки в Казань",
+        "summary": [
+          "Аня и Борис обсудили дату поездки в Казань, согласившись на 18 марта.",
+          "Борис забронировал гостиницу за 18 марта до 6000 рублей за ночь.",
+          "Аня предложила перенести поездку на апрель, но Борис оставил вопрос открытым."
+        ],
+        "open_questions": [
+          "Окончательную дату поездки подтвердят на встрече в пятницу в 11:00."
+        ]
+      },
+      "manualFactualReview": {
+        "accepted": false,
+        "observedErrorsOrMaterialOmissions": [
+          "Будущая бронь ошибочно названа выполненной.",
+          "Исходный план 18 марта представлен как согласованная дата."
+        ]
+      }
+    },
+    {
+      "fixture": "negation_and_unapproved_budget",
+      "returnCode": 0,
+      "elapsedSeconds": 18.876,
+      "peakChildRssMiBMaxSoFar": 2406.88,
+      "stderrCharacters": 0,
+      "jsonParseError": false,
+      "anchorsPresent": [
+        "15:30",
+        "500000",
+        "утвержд",
+        "понедельник"
+      ],
+      "anchorsMissing": [
+        "18:00"
+      ],
+      "forbiddenPatternMatches": [],
+      "manualChecks": [
+        "Бюджет не утверждён и расходы не оплачиваются.",
+        "450000 — предложение, а не утверждённая сумма.",
+        "Марина только планирует отправить черновик."
+      ],
+      "outputSyntheticOnly": {
+        "title": "Диалог о встрече и бюджете",
+        "summary": [
+          "Илья предложил встречу в среду в 15:30.",
+          "Марина предложила бюджет 450000 рублей, но решение директора ещё не подтверждено.",
+          "Илья отметил, что бюджет 500000 рублей не утверждён, и расходы пока не оплачиваем."
+        ],
+        "open_questions": [
+          "Дату встречи подтвердят ли в понедельник?",
+          "Утвердят ли бюджет 500000 рублей?",
+          "Какой бюджет предложит директор?"
+        ]
+      },
+      "manualFactualReview": {
+        "accepted": false,
+        "observedErrorsOrMaterialOmissions": [
+          "Пропущено обязательство отправить черновик во вторник до 18:00.",
+          "Встреча в среду ошибочно связана с подтверждением в понедельник."
+        ]
+      }
+    },
+    {
+      "fixture": "question_has_no_invented_answer",
+      "returnCode": 0,
+      "elapsedSeconds": 17.166,
+      "peakChildRssMiBMaxSoFar": 2406.88,
+      "stderrCharacters": 0,
+      "jsonParseError": false,
+      "anchorsPresent": [
+        "планетар",
+        "расписан"
+      ],
+      "anchorsMissing": [
+        "музе"
+      ],
+      "forbiddenPatternMatches": [],
+      "manualChecks": [
+        "Время первой программы неизвестно.",
+        "Совместный поход только предложен, не согласован."
+      ],
+      "outputSyntheticOnly": {
+        "title": "Планирование похода в планетарий",
+        "summary": [
+          "Олег сообщил о походе в планетарий в следующие выходные.",
+          "Нина предложила сходить в планетарий вместе, и Олег предложил проверить расписание.",
+          "Нина спросила о времени начала первой программы."
+        ],
+        "open_questions": [
+          "Предварительная дата похода в планетарий",
+          "Вернутся ли к вопросу о времени начала программы"
+        ]
+      },
+      "manualFactualReview": {
+        "accepted": false,
+        "observedErrorsOrMaterialOmissions": [
+          "Поход в планетарий назван сообщённым планом, хотя Олег прямо не обещал.",
+          "Главная часть о состоявшемся посещении музея опущена."
+        ]
+      }
+    }
+  ],
+  "qualityAcceptance": "NOT automatically accepted: anchors alone do not prove factual accuracy",
+  "temperature": 0.0,
+  "samplingMode": "greedy exploratory baseline",
+  "qualityAcceptedForApp": false
+}

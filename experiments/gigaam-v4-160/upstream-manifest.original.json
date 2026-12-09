@@ -1,0 +1,492 @@
+{
+  "model_name": "rnnt_dynamic",
+  "future_context_ms": 160,
+  "batched": false,
+  "advance": {
+    "file": "rnnt_dynamic_advance.onnx"
+  },
+  "whole": {
+    "file": "rnnt_dynamic_encoder.onnx"
+  },
+  "subsampling_factor": 4,
+  "frame_shift_ms": 40.0,
+  "encoder_dim": 768,
+  "frontend": {
+    "file": "rnnt_dynamic_stream_frontend.onnx",
+    "states": [
+      {
+        "shape": [
+          1,
+          1,
+          2,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "shape": [
+          1,
+          16,
+          1,
+          64
+        ],
+        "dtype": "float32"
+      },
+      {
+        "shape": [
+          1,
+          32,
+          1,
+          31
+        ],
+        "dtype": "float32"
+      },
+      {
+        "shape": [
+          1,
+          64,
+          2,
+          15
+        ],
+        "dtype": "float32"
+      }
+    ]
+  },
+  "step": {
+    "file": "rnnt_dynamic_stream_step.onnx"
+  },
+  "states": [
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        16,
+        1024
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        32,
+        768
+      ],
+      "dtype": "float32"
+    },
+    {
+      "shape": [
+        1,
+        768,
+        2
+      ],
+      "dtype": "float32"
+    }
+  ]
+}

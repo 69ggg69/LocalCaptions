@@ -1,0 +1,78 @@
+{
+  "engine": "nemotron-full-fp32-gpu",
+  "source": "opted_in_wav",
+  "sampleRate": 16000,
+  "samples": 2880000,
+  "durationMs": 180000,
+  "modelLoadMs": 3843,
+  "inferenceMs": 46261,
+  "rtf": 0.25700555555555554,
+  "distinctActiveSlots": 5,
+  "activityCount": 130,
+  "posteriorFrames": 17999,
+  "posteriorFrameMs": 10,
+  "posteriorLayout": "frame-major, 8 slots, raw logits",
+  "scoreMeaning": "sigmoid activity scores; not calibrated identity probabilities",
+  "aboveHalfOverlapMs": 2800,
+  "perSlot": [
+    {
+      "slot": 1,
+      "sigmoidMax": 0.9933208898517948,
+      "sigmoidAverage": 0.13129768170622147,
+      "aboveHalfActivityMs": 22040,
+      "activityDurationMs": 22040
+    },
+    {
+      "slot": 2,
+      "sigmoidMax": 0.9749390803355403,
+      "sigmoidAverage": 0.06882741375356809,
+      "aboveHalfActivityMs": 6410,
+      "activityDurationMs": 6410
+    },
+    {
+      "slot": 3,
+      "sigmoidMax": 0.8543641880110963,
+      "sigmoidAverage": 0.11372506316846724,
+      "aboveHalfActivityMs": 17870,
+      "activityDurationMs": 17870
+    },
+    {
+      "slot": 4,
+      "sigmoidMax": 0.8534250592562767,
+      "sigmoidAverage": 0.041162829083078056,
+      "aboveHalfActivityMs": 4790,
+      "activityDurationMs": 4790
+    },
+    {
+      "slot": 5,
+      "sigmoidMax": 0.6399442076436134,
+      "sigmoidAverage": 0.03081102869797221,
+      "aboveHalfActivityMs": 1360,
+      "activityDurationMs": 1360
+    },
+    {
+      "slot": 6,
+      "sigmoidMax": 0.0740357327395785,
+      "sigmoidAverage": 0.006984510576360721,
+      "aboveHalfActivityMs": 0,
+      "activityDurationMs": 0
+    },
+    {
+      "slot": 7,
+      "sigmoidMax": 0.028947578007460072,
+      "sigmoidAverage": 0.002021462000259322,
+      "aboveHalfActivityMs": 0,
+      "activityDurationMs": 0
+    },
+    {
+      "slot": 8,
+      "sigmoidMax": 0.013861601311487231,
+      "sigmoidAverage": 0.0006702899499831218,
+      "aboveHalfActivityMs": 0,
+      "activityDurationMs": 0
+    }
+  ],
+  "pcmStored": false,
+  "transcriptStored": false,
+  "embeddingsStored": false
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "apkSha256": "be042fdc9265019b9b35dde3181f65980d8657e016e2e5b1ef6c56aeb4acd911",
+  "apkBytes": 1502616207,
+  "jvm": {
+    "core": {
+      "tests": 70,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "app": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "lint": "passed",
+  "internetPermission": false,
+  "apkSignatureV2Verified": true,
+  "latestApkDeviceRun": "pending: OnePlus Wi-Fi debugging disconnected; prior Giga candidate has 31 functional passes / 4 opt-in skips"
+}

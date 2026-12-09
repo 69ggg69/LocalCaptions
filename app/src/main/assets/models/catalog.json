@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "runtime": {
+    "sherpa": "2.0.3",
+    "litert": "2.2.0",
+    "abi": [
+      "arm64-v8a"
+    ],
+    "onnxruntime": "1.32.0",
+    "sherpaVariant": "static-link-onnxruntime"
+  },
+  "models": [
+    {
+      "id": "tone",
+      "version": "2025-09-08",
+      "license": "Apache-2.0",
+      "source": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models",
+      "runtime": "Sherpa-ONNX CPU",
+      "sampleRate": 8000,
+      "artifacts": [
+        {
+          "path": "tone/model.onnx",
+          "format": "ONNX",
+          "size": 144193702,
+          "sha256": "5ded080e2a6c86ecc11bcb0902d77524eb3e8b0844cb0c0754347f5aafb4dabc",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-t-one-russian-2025-09-08.tar.bz2",
+          "archiveSha256": "b9c907450e99a6e5049e279bf18368a17db0bdc5e63b7fa978943138debbe3ae",
+          "archiveMember": "sherpa-onnx-streaming-t-one-russian-2025-09-08/model.onnx"
+        },
+        {
+          "path": "tone/tokens.txt",
+          "format": "data",
+          "size": 202,
+          "sha256": "27f7b3ba2096c572375fba1a6b29af1f80d86e08a329940612908112695f97e0",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-t-one-russian-2025-09-08.tar.bz2",
+          "archiveSha256": "b9c907450e99a6e5049e279bf18368a17db0bdc5e63b7fa978943138debbe3ae",
+          "archiveMember": "sherpa-onnx-streaming-t-one-russian-2025-09-08/tokens.txt"
+        }
+      ]
+    },
+    {
+      "id": "campplus",
+      "version": "zh-en-16k-advanced-2023",
+      "license": "Apache-2.0",
+      "source": "https://github.com/modelscope/3D-Speaker",
+      "runtime": "Sherpa-ONNX CPU",
+      "sampleRate": 16000,
+      "artifacts": [
+        {
+          "path": "campplus.onnx",
+          "format": "ONNX",
+          "size": 28281165,
+          "sha256": "53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx"
+        }
+      ]
+    },
+    {
+      "id": "nemotron",
+      "version": "c6e48fcb3519be365babc7bd74e3e0ae2dc5c855",
+      "license": "OpenMDW-1.1",
+      "source": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/tree/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855",
+      "runtime": "LiteRT CompiledModel GPU FP32",
+      "sampleRate": 16000,
+      "artifacts": [
+        {
+          "path": "nemotron/frontend_mel128_257.bin",
+          "format": "data",
+          "size": 131584,
+          "sha256": "bce5ec5f194a5913f6508cee5a85512e7bad2352db8fc28f5c6ff75af8b09137",
+          "url": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/resolve/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855/assets/frontend_mel128_257.bin"
+        },
+        {
+          "path": "nemotron/hann400.bin",
+          "format": "data",
+          "size": 1600,
+          "sha256": "c427e2029118cf789649e5a4d439b6115d0dd0cbf95dcd22f65e3c848add8c5b",
+          "url": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/resolve/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855/assets/hann400.bin"
+        },
+        {
+          "path": "nemotron/nemotron3_diar_encoder_low_latency_fp16.tflite",
+          "format": "LiteRT",
+          "size": 198693728,
+          "sha256": "c5685c76a59e115d47d8e3788192582e966a1b19f53add55d34d7841943be3b9",
+          "url": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/resolve/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855/nemotron3_diar_encoder_low_latency_fp16.tflite"
+        },
+        {
+          "path": "nemotron/nemotron3_diar_frontend.tflite",
+          "format": "LiteRT",
+          "size": 2098556,
+          "sha256": "c01df58c31b425183c5a008552b517e53007fee39748baa2a4c49c1a55072810",
+          "url": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/resolve/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855/nemotron3_diar_frontend.tflite"
+        },
+        {
+          "path": "nemotron/silence_embeds.bin",
+          "format": "data",
+          "size": 2048,
+          "sha256": "d4417b3c0eabdf7c47032fac2b5b5a7ee83d819a6ddda8fd8eaf74e2b5cc4ac7",
+          "url": "https://huggingface.co/litert-community/Nemotron-3-Diarization-LiteRT/resolve/c6e48fcb3519be365babc7bd74e3e0ae2dc5c855/assets/silence_embeds.bin"
+        }
+      ]
+    },
+    {
+      "id": "silero",
+      "version": "5.0",
+      "license": "MIT",
+      "source": "https://github.com/snakers4/silero-vad/tree/v5.0",
+      "runtime": "Sherpa-ONNX CPU",
+      "sampleRate": 16000,
+      "artifacts": [
+        {
+          "path": "silero/silero_vad.onnx",
+          "format": "ONNX",
+          "size": 2313101,
+          "sha256": "6b99cbfd39246b6706f98ec13c7c50c6b299181f2474fa05cbc8046acc274396",
+          "url": "https://github.com/snakers4/silero-vad/raw/refs/tags/v5.0/files/silero_vad.onnx"
+        }
+      ]
+    },
+    {
+      "id": "titanet-small",
+      "version": "sherpa-nemo-en-small-2023",
+      "license": "Apache-2.0",
+      "source": "https://catalog.ngc.nvidia.com/orgs/nvidia/nemo/models/titanet_small/1.19.0",
+      "runtime": "Sherpa-ONNX CPU",
+      "sampleRate": 16000,
+      "artifacts": [
+        {
+          "path": "titanet_small.onnx",
+          "format": "ONNX",
+          "size": 40257283,
+          "sha256": "ad4a1802485d8b34c722d2a9d04249662f2ece5d28a7a039063ca22f515a789e",
+          "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/nemo_en_titanet_small.onnx"
+        }
+      ]
+    },
+    {
+      "id": "gigaam-v4",
+      "version": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96-stream160-e2e-fp32",
+      "license": "MIT",
+      "source": "https://huggingface.co/ai-sage/GigaAM-v4/tree/180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+      "runtime": "ONNX Runtime CPU streaming RNNT",
+      "sampleRate": 16000,
+      "artifacts": [
+        {
+          "path": "gigaam-v4/rnnt_dynamic_stream_frontend.onnx",
+          "format": "ONNX",
+          "size": 3228803,
+          "sha256": "67903ea5bc505758cd96fca9e810170fa476d8e3d7de8c3bb61364998accf3bf",
+          "localExport": "tools/gigaam_spike.py + tools/gigaam_mobile_metadata.py",
+          "sourceRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+        },
+        {
+          "path": "gigaam-v4/rnnt_dynamic_stream_step.onnx",
+          "format": "ONNX",
+          "size": 948135266,
+          "sha256": "4667a003930a4efa640a510b418e21c0c6897b2987bbb656693c12fc21231980",
+          "localExport": "tools/gigaam_spike.py + tools/gigaam_mobile_metadata.py",
+          "sourceRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+        },
+        {
+          "path": "gigaam-v4/rnnt_dynamic_e2e_decoder.onnx",
+          "format": "ONNX",
+          "size": 4599971,
+          "sha256": "d37b53d9a9f79b5ef1f05c8e42819e910ff4aea95a954e21a8c07dc295bce0d3",
+          "localExport": "tools/gigaam_spike.py + tools/gigaam_mobile_metadata.py",
+          "sourceRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+        },
+        {
+          "path": "gigaam-v4/rnnt_dynamic_e2e_joint.onnx",
+          "format": "ONNX",
+          "size": 2712939,
+          "sha256": "e9b0f5c91177cc880df1123a7138934b8bae28c9941b044dcaa46d55ff8a6393",
+          "localExport": "tools/gigaam_spike.py + tools/gigaam_mobile_metadata.py",
+          "sourceRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+        },
+        {
+          "path": "gigaam-v4/gigaam-mobile.bin",
+          "format": "data",
+          "size": 57567,
+          "sha256": "9275213b5135aee3a15c667f0744513285f7771ada16b9c79f3ee45e8f3552fd",
+          "localExport": "tools/gigaam_spike.py + tools/gigaam_mobile_metadata.py",
+          "sourceRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96"
+        }
+      ]
+    }
+  ]
+}

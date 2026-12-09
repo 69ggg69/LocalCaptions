@@ -1,0 +1,64 @@
+{
+  "target": "desktopCPU",
+  "androidValidated": false,
+  "runtime": "llama.cpp b13081 llama-completion",
+  "model": "qwen3-1.7b",
+  "modelSha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+  "threads": 4,
+  "contextTokens": 4096,
+  "maximumOutputTokens": 512,
+  "temperature": 0.7,
+  "topP": 0.8,
+  "topK": 20,
+  "minP": 0,
+  "seed": 1,
+  "promptTransport": "stdin",
+  "network": "offline",
+  "fixtures": [
+    {
+      "fixture": "plans_are_not_completed_actions",
+      "returnCode": 0,
+      "elapsedSeconds": 10.973,
+      "peakChildRssMiBMaxSoFar": 2401.62,
+      "stderrCharacters": 0,
+      "jsonParseError": false,
+      "anchorsPresent": [
+        "Казан",
+        "пятниц",
+        "6000",
+        "11:00",
+        "апрел"
+      ],
+      "anchorsMissing": [],
+      "forbiddenPatternMatches": [
+        "забронировал[аи]? гостиниц"
+      ],
+      "manualChecks": [
+        "Будущие действия не представлены как выполненные.",
+        "18 марта — исходный план; перенос на апрель не согласован.",
+        "Лимит 6000 рублей относится к одной ночи."
+      ],
+      "outputSyntheticOnly": {
+        "title": "Обсуждение поездки в Казань",
+        "summary": [
+          "Аня и Борис обсудили дату поездки в Казань, предложив 18 марта.",
+          "Борис забронировал гостиницу за 18 марта до 6000 рублей и предложил проверить цены до пятницы.",
+          "Аня предложила перенести поездку на апрель, но Борис оставил вопрос открытым."
+        ],
+        "open_questions": [
+          "Окончательную дату поездки подтвердят на встрече в пятницу в 11:00."
+        ]
+      },
+      "manualFactualReview": {
+        "accepted": false,
+        "observedErrorsOrMaterialOmissions": [
+          "Будущая бронь снова названа выполненной.",
+          "Проверка цен ошибочно приписана Борису вместо Ани.",
+          "6000 рублей больше не привязаны к одной ночи."
+        ]
+      }
+    }
+  ],
+  "qualityAcceptance": "NOT automatically accepted: anchors alone do not prove factual accuracy",
+  "qualityAcceptedForApp": false
+}

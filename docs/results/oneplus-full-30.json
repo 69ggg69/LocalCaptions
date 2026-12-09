@@ -1,0 +1,40 @@
+{
+  "device": "OnePlus CPH2747",
+  "androidSdk": 37,
+  "durationSeconds": 30,
+  "mode": "FULL",
+  "rtfTotal": 0.4326907323333334,
+  "asrPacketCalls": {
+    "count": 300,
+    "averageMs": 15.065074276666664,
+    "maxMs": 67.980989,
+    "p50Ms": 0.533489,
+    "p95Ms": 50.811823
+  },
+  "speakerPacketCalls": {
+    "count": 300,
+    "averageMs": 28.203998956666673,
+    "maxMs": 259.828802,
+    "p50Ms": 0.417552,
+    "p95Ms": 163.936927
+  },
+  "fullSteps": {
+    "count": 41,
+    "averageMs": 162.5205005365854,
+    "maxMs": 226.351458,
+    "p50Ms": 162.093073,
+    "p95Ms": 172.845469
+  },
+  "asrQueueDrops": 0,
+  "speakerQueueDrops": 0,
+  "pssKiBInitial": 1511422,
+  "pssKiBFinal": 1160423,
+  "pssKiBMax": 1511422,
+  "thermalStatusMax": 0,
+  "partialUpdates": 210,
+  "finalSegments": 5,
+  "knownFixtureFinalHits": 5,
+  "speakerActivities": 42,
+  "embeddings": 28,
+  "notes": "Repeated public fixture at real time; technical integration\/performance only, not WER\/DER or microphone\/Bluetooth test."
+}

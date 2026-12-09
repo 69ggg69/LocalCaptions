@@ -1,0 +1,14 @@
+{
+  "sherpa": "2.0.3",
+  "reference_text": "ну сейчас к тебе приедет бригада давай давай я жду",
+  "partial_updates": 9,
+  "asr_seconds": 0.517,
+  "audio_seconds": 6.36,
+  "input_sample_rate": 16000,
+  "asr_rtf_desktop": 0.081,
+  "embedding_dimension": 192,
+  "titanet_embedding_dimension": 192,
+  "vad_detected_speech": true,
+  "hashes_verified": true,
+  "device": "Linux x86_64 CPU; not Android acceptance"
+}

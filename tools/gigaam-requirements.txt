@@ -1,0 +1,10 @@
+# Install torch==2.11.0+cpu and torchaudio==2.11.0+cpu from download.pytorch.org/whl/cpu first.
+numpy==2.5.5
+transformers==4.57.1
+onnx==1.23.2
+onnxruntime==1.32.0
+hydra-core==1.3.2
+omegaconf==2.3.0
+sentencepiece==0.2.1
+soundfile==0.13.1
+tqdm==4.67.1

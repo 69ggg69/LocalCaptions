@@ -1,0 +1,16 @@
+{
+  "upstreamRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+  "runtime": "ONNX Runtime Java 1.32.0",
+  "target": "desktopCPU",
+  "androidValidated": false,
+  "audioSeconds": 6.36,
+  "packetSamples": 1600,
+  "tokenCount": 25,
+  "allTokenIdsEqualPinnedUpstream": true,
+  "allEmissionFramesEqualPinnedUpstream": true,
+  "meanAbsLogMelError": 0.0001200006,
+  "maxAbsLogMelError": 0.021038055,
+  "loadMs": 7933,
+  "inferenceMs": 2725,
+  "rtf": 0.42845911949685533
+}

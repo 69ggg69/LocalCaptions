@@ -1,0 +1,17 @@
+{
+  "engine": "gigaam-v4",
+  "source": "opted_in_wav",
+  "sampleRate": 16000,
+  "samples": 2880000,
+  "durationMs": 180000,
+  "modelLoadMs": 1957,
+  "inferenceMs": 63807,
+  "rtf": 0.3544833333333333,
+  "partialUpdates": 1139,
+  "finalSegments": 38,
+  "finalCharacters": 913,
+  "firstSegmentStartMs": 2080,
+  "lastSegmentEndMs": 180000,
+  "approximateSegmentTimings": true,
+  "transcriptStored": false
+}

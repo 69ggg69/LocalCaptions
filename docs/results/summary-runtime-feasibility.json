@@ -1,0 +1,51 @@
+{
+  "runtime": "ggml-org/llama.cpp",
+  "tag": "b13081",
+  "desktopArchive": {
+    "name": "llama-b13081-bin-ubuntu-x64.tar.gz",
+    "sha256": "206fcd594b62718b1d28743e7b1d7a3a410adf82ada73dbc3b24bcf11328fffd",
+    "size": 23838663
+  },
+  "androidArchive": {
+    "name": "llama-b13081-bin-android-arm64.tar.gz",
+    "sha256": "44562b26e6b724a3fc59725bd04133e7407d79aaee95a887aa760029858e9b25",
+    "size": 84594176
+  },
+  "selectedExecutable": "llama-completion",
+  "directAndroidDependencyCountIncludingCpuBackends": 13,
+  "directAndroidDependencyBytesIncludingAllCpuBackends": 195656624,
+  "androidDependenciesUseSystemLibcMAndDl": true,
+  "requiresLibCxxShared": false,
+  "requiresJniWrapper": false,
+  "requiresRuntimeServer": false,
+  "llamaCliRejectedReason": "b13081 llama-cli launches embedded server and needs a free TCP port; inappropriate for APK without INTERNET permission",
+  "logDisableRejectedReason": "llama-completion routes generated text through generic LOG; --log-disable also suppresses the result",
+  "validatedDesktopFlags": [
+    "--offline",
+    "--log-verbosity 0",
+    "--no-display-prompt",
+    "--simple-io",
+    "--no-conversation",
+    "-f /dev/stdin"
+  ],
+  "promptWrittenToDisk": false,
+  "syntheticOutputOnly": true,
+  "androidExecuted": false,
+  "apkIntegrated": false,
+  "models": [
+    {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "size": 1117320736,
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    },
+    {
+      "id": "ggml-org/Qwen3-1.7B-GGUF",
+      "revision": "daeb8e2d528a760970442092f6bf1e55c3b659eb",
+      "file": "Qwen3-1.7B-Q4_K_M.gguf",
+      "size": 1282439264,
+      "sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5"
+    }
+  ]
+}

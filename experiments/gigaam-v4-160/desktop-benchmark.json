@@ -1,0 +1,17 @@
+{
+  "revision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+  "target": "desktopCPU",
+  "androidValidated": false,
+  "audioSeconds": 6.36,
+  "partialUpdates": 12,
+  "finalOutputHeads": 2,
+  "threads": 2,
+  "rtf": 0.6119855933909819,
+  "packetMsMean": 59.88043652256378,
+  "packetMsP50": 76.67654799297452,
+  "packetMsP95": 126.77004439756273,
+  "packetMsMax": 181.48562300484627,
+  "expectedSubstringMatches": 2,
+  "matchesPyTorchStreamingReference": true,
+  "referenceHeadsCompared": 2
+}

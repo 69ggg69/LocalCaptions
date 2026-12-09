@@ -1,0 +1,27 @@
+{
+  "sherpa": "2.0.3",
+  "decodeFrameSeconds": 0.3,
+  "tokenGridSeconds": 0.03,
+  "verifiedNativeStartTimeAcrossResets": true,
+  "exactAcousticWordBoundaries": false,
+  "segments": [
+    {
+      "anchorSeconds": 0.0,
+      "tokenCount": 38,
+      "firstTokenSeconds": 0.66,
+      "lastTokenSeconds": 3.51
+    },
+    {
+      "anchorSeconds": 4.5,
+      "tokenCount": 51,
+      "firstTokenSeconds": 1.8,
+      "lastTokenSeconds": 5.34
+    },
+    {
+      "anchorSeconds": 10.8,
+      "tokenCount": 12,
+      "firstTokenSeconds": 1.86,
+      "lastTokenSeconds": 2.34
+    }
+  ]
+}

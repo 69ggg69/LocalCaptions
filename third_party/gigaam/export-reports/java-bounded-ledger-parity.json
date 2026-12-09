@@ -1,0 +1,22 @@
+{
+  "target": "desktopCPU",
+  "androidValidated": false,
+  "modelLoadMs": 3435,
+  "audioSeconds": 6.36,
+  "inferenceMs": 3000.169,
+  "rtf": 0.471725,
+  "packetP95Ms": 80.222,
+  "packetMaxMs": 90.049,
+  "partialUpdates": 12,
+  "tokenCount": 25,
+  "tokenIdsSha256": "98bd0e37962f11959aaaab89c6ea6b5c6aebd957b49f636c0da534178ee3c660",
+  "tokenFramesSha256": "7c7bd706894641848be66d4ec07aaccf5e4ecc98b171fbcc5dd6268778c8d950",
+  "transcriptStored": false,
+  "boundedAcknowledgements": true,
+  "maxPendingTokens": 7,
+  "decodedTextSha256": "655ad2ffa3f0284e5c872c610b6350b2bab605bcb637ce64ee955ac531795d22",
+  "upstreamRevision": "180301a192bb45bc2b2ca122e0d4aab24ffe7a96",
+  "allTokenIdsEqualPinnedUpstream": true,
+  "allEmissionFramesEqualPinnedUpstream": true,
+  "decodedTextEqualPinnedUpstream": true
+}

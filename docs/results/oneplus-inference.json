@@ -1,0 +1,25 @@
+{
+  "device": "OnePlus 15 CPH2747",
+  "android": "17",
+  "date": "2026-12-08",
+  "tests": [
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "name": "nemotronGpuStreamsWithBoundedStateAndOverlapFlags",
+      "seconds": "5.665",
+      "passed": true
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "name": "camPlusProducesFiniteUnitEmbeddingsAndSileroDetectsSpeech",
+      "seconds": "0.509",
+      "passed": true
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "name": "tOneProducesStreamingPartialAndFinalRussianText",
+      "seconds": "2.368",
+      "passed": true
+    }
+  ]
+}

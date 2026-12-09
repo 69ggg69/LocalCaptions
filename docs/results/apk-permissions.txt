@@ -1,0 +1,4 @@
+package: org.localcaptions
+uses-permission: name='android.permission.RECORD_AUDIO'
+permission: org.localcaptions.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='org.localcaptions.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

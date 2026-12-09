@@ -1,0 +1,11 @@
+* text=auto
+gradlew.bat text eol=crlf whitespace=cr-at-eol
+docs/specification.md whitespace=-blank-at-eol
+*.aar binary
+*.jar binary
+*.png binary
+*.wav binary
+*.model binary
+*.onnx binary
+*.tflite binary
+*.bin binary

@@ -1,0 +1,61 @@
+{
+  "device": "OnePlus15 CPH2747",
+  "android": 17,
+  "results": [
+    {
+      "class": "org.localcaptions.audio.AudioCaptureDeviceTest",
+      "test": "builtinInputRecordsContinuousMonoWithoutChangingOutputMode",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.EnrollmentRecorderTest",
+      "test": "consentingReferenceVoicePassesVadAndPersistsSeveralProtectedProfiles",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.PipelineSmokeTest",
+      "test": "liteFullAndTextSwitchKeepAsrSessionAndReadCaptionsUntilExplicitStop",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.audio.PipelineSmokeTest",
+      "test": "overloadingInputDoesNotBlockCaptureAndReportsDroppedAudio",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "settingsPersistAcrossRepositoryInstancesAndClampTextSize",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "encryptionRandomizesCiphertextAndRejectsTamperingAndWrongIdentity",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "enrollmentBatchRollsBackOnInvalidSampleAndSqlConstraintFailure",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.data.ProtectedStorageTest",
+      "test": "repositoryRoundTripsProfilesAndCascadesDeletionWithoutConsentBypass",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "nemotronGpuStreamsWithBoundedStateAndOverlapFlags",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "camPlusProducesFiniteUnitEmbeddingsAndSileroDetectsSpeech",
+      "code": 0
+    },
+    {
+      "class": "org.localcaptions.ml.InferenceSmokeTest",
+      "test": "tOneProducesStreamingPartialAndFinalRussianText",
+      "code": 0
+    }
+  ]
+}
